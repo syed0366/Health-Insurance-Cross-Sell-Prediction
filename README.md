@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="Assets/Banner.png" width="100%" alt="Health Insurance Cross-Sell Prediction">
+</p>
+
 # Health Insurance Cross-Sell Analytics & Customer Response Prediction
 
 ## 📌 Project Overview
